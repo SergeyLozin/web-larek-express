@@ -1,10 +1,10 @@
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 
 # Dependency directory
-node_modules
+node_modules/
 
 # Optional npm cache directory
 .npm
@@ -15,6 +15,18 @@ node_modules
 .vscode
 
 # Typescript build
-dist
-temp
+dist/
+temp/
+
+# Environment files
 .env
+.env.local
+.env.*.local
+
+# Uploaded files
+public/images/uploads/
+uploads/
+
+# OS files
+Thumbs.db
+Desktop.ini
